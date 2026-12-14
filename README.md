@@ -51,7 +51,6 @@
 
 
 
-
 # SIMD Test
 
 Results: both gcc and clang can perform simple SIMD optimization when -O3 is
